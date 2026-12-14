@@ -33,6 +33,14 @@ The following cloud providers are currently supported:
 - DigitalOcean Cloud (alpha)
 
 ## Installation
+try this also
+# Assuming python3.12 is installed
+python3.12 -m venv venv
+source venv/bin/activate
+pip install scoutsuite
+scout aws
+
+or
 
 Refer to the [wiki](https://github.com/nccgroup/ScoutSuite/wiki/Setup).
 
