@@ -34,10 +34,15 @@ The following cloud providers are currently supported:
 
 ## Installation
 try this also
+
 # Assuming python3.12 is installed
+
 python3.12 -m venv venv
+
 source venv/bin/activate
+
 pip install scoutsuite
+
 scout aws
 
 or
